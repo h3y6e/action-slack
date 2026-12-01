@@ -4,7 +4,11 @@
   "packageRules": [
     {
       "matchPackageNames": ["h3y6e/action-slack"],
-      "pinDigests": false
+      "enabled": false
+    },
+    {
+      "matchPackageNames": ["@types/node"],
+      "allowedVersions": "24.x"
     }
   ]
 }
