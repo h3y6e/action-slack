@@ -64,7 +64,7 @@ describe('Client (integration)', () => {
 
   beforeAll(() => {
     originalDispatcher = getGlobalDispatcher();
-    mswServer.listen({ onUnhandledRequest: 'bypass' });
+    mswServer.listen({ onUnhandledFrame: 'bypass' });
   });
 
   afterAll(() => {
