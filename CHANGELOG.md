@@ -1,5 +1,23 @@
 # Changelog
 
+## [v4.0.11](https://github.com/h3y6e/action-slack/compare/v4.0.10...v4.0.11) - 2026-12-16
+
+- fix(deps): update Node.js runtime to 24.22.1 by @h3y6e in https://github.com/h3y6e/action-slack/pull/141
+- chore(deps): update jdx/mise-action action to v5 by @renovate[bot] in https://github.com/h3y6e/action-slack/pull/159
+- chore(deps): update actions/checkout action to v7 by @renovate[bot] in https://github.com/h3y6e/action-slack/pull/157
+- chore(deps): update songmu/tagpr action to v1.22.0 by @renovate[bot] in https://github.com/h3y6e/action-slack/pull/155
+- chore(deps): update dependencies by @h3y6e in https://github.com/h3y6e/action-slack/pull/164
+- chore(deps): update dependency undici to v6.29.2 by @renovate[bot] in https://github.com/h3y6e/action-slack/pull/168
+- chore(deps): update pullfrog/pullfrog action to v0.1.170 by @renovate[bot] in https://github.com/h3y6e/action-slack/pull/169
+- chore(deps): update dependency oxlint to v1.97.0 by @renovate[bot] in https://github.com/h3y6e/action-slack/pull/152
+- chore(deps): update dependency pnpm to v12.29.0 by @renovate[bot] in https://github.com/h3y6e/action-slack/pull/153
+- chore(deps): update dependency tsdown to v0.23.10 by @renovate[bot] in https://github.com/h3y6e/action-slack/pull/148
+- chore(deps): update dependency msw to v3.0.10 by @renovate[bot] in https://github.com/h3y6e/action-slack/pull/167
+- chore(deps): update dependency @slack/webhook to v8.1.1 by @renovate[bot] in https://github.com/h3y6e/action-slack/pull/165
+- chore(deps): update dependency oxfmt to v0.82.0 by @renovate[bot] in https://github.com/h3y6e/action-slack/pull/151
+- chore(deps): update dependency @types/node to v24.19.5 by @renovate[bot] in https://github.com/h3y6e/action-slack/pull/166
+- fix(deps): update dependency astro to ~7.5.0 by @renovate[bot] in https://github.com/h3y6e/action-slack/pull/156
+
 ## [v4.0.10](https://github.com/h3y6e/action-slack/compare/v4.0.9...v4.0.10) - 2026-09-16
 
 - chore(deps): update actions/cache action to v5.0.5 by @renovate[bot] in https://github.com/h3y6e/action-slack/pull/82
